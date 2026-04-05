@@ -1,0 +1,506 @@
+Date,Produit,Categorie,Region,Vendeur,Quantite,Prix_Unitaire,Chiffre_Affaires,Marge
+2024-09-26,Tapis de Sol,Mobilier,Centre,Mehdi Jlassi,20.0,61.38,1227.6,405.36
+2023-08-08,Coque Protection,Téléphonie,Est,Rania Chabbi,7.0,13.87,97.09,64.42
+2023-11-11,Souris Sans Fil,Informatique,Sud,Omar Mansouri,8.0,44.28,354.24,141.14
+2023-11-26,Écouteurs Bluetooth,Téléphonie,Ouest,Rania Chabbi,7.0,79.18,554.26,241.24
+2023-05-24,Smartphone,Téléphonie,Centre,Mehdi Jlassi,6.0,831.8,4990.8,1549.57
+2024-08-12,Écran 24 pouces,Informatique,Ouest,Rania Chabbi,13.0,303.62,3947.06,1156.92
+2023-06-20,Smartphone,Téléphonie,Sud,Mehdi Jlassi,4.0,896.14,3584.56,923.53
+2023-09-03,Chaise de Bureau,Mobilier,Sud,Mehdi Jlassi,18.0,261.79,4712.22,1741.22
+2024-03-01,Tablette,Téléphonie,Ouest,Ahmed Ben Ali,18.0,453.39,8161.02,1973.88
+2023-12-02,Clavier Mécanique,Informatique,Nord,Sonia Trabelsi,12.0,87.15,1045.8,271.29
+2023-07-18,Tapis de Sol,Mobilier,Est,Mehdi Jlassi,5.0,61.57,307.85,104.57
+2024-01-25,Imprimante Laser,Informatique,Ouest,Mehdi Jlassi,6.0,243.51,1461.06,293.42
+2023-04-29,Écran 24 pouces,Informatique,Centre,Ahmed Ben Ali,2.0,342.96,685.92,163.96
+2024-06-14,Écouteurs Bluetooth,Téléphonie,Nord,Omar Mansouri,8.0,85.6,684.8,242.8
+2023-09-03,Écran 24 pouces,Informatique,Nord,Omar Mansouri,8.0,328.83,2630.64,637.69
+2023-07-28,Tablette,Téléphonie,Centre,Omar Mansouri,16.0,483.55,7736.8,2236.73
+2023-03-18,Clavier Mécanique,Informatique,Nord,Rania Chabbi,15.0,92.37,1385.55,411.91
+2023-02-27,Bureau Ergonomique,Mobilier,Nord,Sonia Trabelsi,3.0,379.99,1139.97,391.08
+2023-04-04,Étagère Modulable,Mobilier,Nord,Ahmed Ben Ali,14.0,110.32,1544.48,546.19
+2024-01-13,Écouteurs Bluetooth,Téléphonie,Ouest,Mehdi Jlassi,19.0,71.14,1351.66,585.13
+2024-04-05,Smartphone,Téléphonie,Est,Rania Chabbi,3.0,862.57,2587.71,783.17
+2023-05-23,Écran 24 pouces,Informatique,Ouest,Ahmed Ben Ali,12.0,323.46,3881.52,1044.08
+2023-09-01,Imprimante Laser,Informatique,Ouest,Sonia Trabelsi,18.0,231.62,4169.16,1037.05
+2024-08-06,Chargeur Rapide,Téléphonie,Sud,Mehdi Jlassi,18.0,33.52,603.36,262.25
+2024-12-28,Souris Sans Fil,Informatique,Nord,Mehdi Jlassi,4.0,46.59,186.36,58.66
+2024-11-02,Clavier Mécanique,Informatique,Sud,Sonia Trabelsi,5.0,92.76,463.8,152.85
+2023-05-17,Lampe de Bureau,Mobilier,Ouest,Omar Mansouri,18.0,56.05,1008.9,480.95
+2023-10-08,Imprimante Laser,Informatique,Nord,Omar Mansouri,18.0,243.98,4391.64,1105.33
+2023-09-19,Imprimante Laser,Informatique,Est,Ahmed Ben Ali,1.0,249.87,249.87,53.83
+2024-08-21,Souris Sans Fil,Informatique,Sud,Ahmed Ben Ali,6.0,44.55,267.3,88.34
+2023-09-26,Coque Protection,Téléphonie,Ouest,Mehdi Jlassi,4.0,15.52,62.08,36.93
+2024-10-27,Imprimante Laser,Informatique,Sud,Mehdi Jlassi,3.0,257.73,773.19,157.36
+2023-05-24,Chaise de Bureau,Mobilier,Centre,Rania Chabbi,6.0,314.18,1885.08,725.39
+2023-12-19,Bureau Ergonomique,Mobilier,Ouest,Omar Mansouri,11.0,394.92,4344.12,1478.6
+2023-05-14,Écran 24 pouces,Informatique,Est,Mehdi Jlassi,11.0,347.27,3819.97,1035.24
+2024-01-25,Smartphone,Téléphonie,Ouest,Omar Mansouri,2.0,,1739.94,480.45
+2023-08-12,Écran 24 pouces,Informatique,Centre,Omar Mansouri,1.0,323.92,323.92,96.58
+2024-12-10,Écran 24 pouces,Informatique,Nord,Ahmed Ben Ali,15.0,307.64,4614.6,1255.42
+2024-11-25,Coque Protection,Téléphonie,Ouest,Omar Mansouri,10.0,13.64,136.4,79.27
+2023-06-23,Bureau Ergonomique,Mobilier,Nord,Mehdi Jlassi,17.0,392.45,6671.65,2418.62
+2023-12-01,Smartphone,Téléphonie,Ouest,Mehdi Jlassi,8.0,777.7,6221.6,1700.02
+2023-02-19,Ordinateur Portable,Informatique,Nord,Rania Chabbi,1.0,1109.82,1109.82,307.22
+2023-12-16,Clavier Mécanique,Informatique,Est,Mehdi Jlassi,11.0,93.93,1033.23,316.25
+2024-09-30,Smartphone,Téléphonie,Nord,Mehdi Jlassi,17.0,817.58,13898.86,4055.07
+2024-06-30,Ordinateur Portable,Informatique,Ouest,Omar Mansouri,19.0,1239.12,23543.28,5151.18
+2023-05-18,Tapis de Sol,Mobilier,Est,Mehdi Jlassi,13.0,63.26,822.38,303.18
+2023-02-25,Bureau Ergonomique,Mobilier,Nord,Ahmed Ben Ali,-2.0,397.34,5165.42,1970.93
+2024-01-24,Bureau Ergonomique,Mobilier,Sud,Omar Mansouri,19.0,364.87,6932.53,2461.28
+2023-02-10,Tapis de Sol,Mobilier,Nord,Rania Chabbi,17.0,62.22,1057.74,427.58
+2024-10-16,Souris Sans Fil,Informatique,Nord,Mehdi Jlassi,8.0,42.51,340.08,127.47
+2024-04-18,Tablette,Téléphonie,Est,Omar Mansouri,-4.0,466.62,3732.96,1111.57
+2024-10-19,Souris Sans Fil,Informatique,,Rania Chabbi,17.0,43.6,741.2,288.84
+2024-06-27,Tapis de Sol,Mobilier,Nord,Omar Mansouri,11.0,64.85,713.35,239.51
+2024-06-02,Bureau Ergonomique,Mobilier,Est,Ahmed Ben Ali,-1.0,404.5,5663.0,1747.5
+2023-02-28,Souris Sans Fil,Informatique,Ouest,Mehdi Jlassi,17.0,47.71,811.07,299.15
+2023-02-23,Clavier Mécanique,Informatique,Sud,Omar Mansouri,2.0,97.08,194.16,50.72
+2023-07-31,Étagère Modulable,Mobilier,Sud,Ahmed Ben Ali,19.0,116.42,2211.98,682.01
+2024-02-20,Imprimante Laser,Informatique,Ouest,Ahmed Ben Ali,2.0,232.9,465.8,99.88
+2023-06-06,Chaise de Bureau,Mobilier,Sud,Ahmed Ben Ali,14.0,284.64,3984.96,1533.64
+2024-04-06,Tapis de Sol,Mobilier,Est,Ahmed Ben Ali,14.0,59.19,828.66,315.08
+2024-07-03,Smartphone,Téléphonie,Nord,Ahmed Ben Ali,9.0,795.36,7158.24,2445.46
+2023-06-01,Tablette,Téléphonie,Sud,Ahmed Ben Ali,10.0,437.82,4378.2,1335.7
+2024-02-01,Tablette,Téléphonie,Est,Omar Mansouri,2.0,476.03,952.06,268.42
+2024-06-25,Imprimante Laser,Informatique,Centre,Ahmed Ben Ali,4.0,259.09,1036.36,230.53
+2023-09-16,Bureau Ergonomique,Mobilier,Sud,Rania Chabbi,13.0,347.62,4519.06,1814.51
+2024-09-05,Ordinateur Portable,Informatique,Nord,Sonia Trabelsi,10.0,1306.88,13068.8,3529.25
+2023-09-10,Chaise de Bureau,Mobilier,Nord,Ahmed Ben Ali,9.0,269.94,2429.46,981.82
+2024-10-03,Écran 24 pouces,Informatique,Est,Rania Chabbi,3.0,333.67,1001.01,257.96
+2023-10-20,Tablette,Téléphonie,Centre,Rania Chabbi,5.0,422.09,2110.45,521.56
+2023-08-28,Tablette,Téléphonie,Nord,Ahmed Ben Ali,1.0,424.21,424.21,100.03
+2023-03-16,Ordinateur Portable,Informatique,Ouest,Omar Mansouri,19.0,1319.06,25062.14,5463.41
+2024-03-04,Chargeur Rapide,Téléphonie,Nord,Mehdi Jlassi,18.0,35.66,641.88,324.76
+2024-05-04,Chargeur Rapide,Téléphonie,Ouest,Mehdi Jlassi,6.0,34.72,208.32,94.68
+2024-03-25,Écran 24 pouces,Informatique,Centre,Sonia Trabelsi,2.0,296.97,593.94,190.92
+2023-01-06,Tapis de Sol,Mobilier,Nord,Rania Chabbi,8.0,60.79,486.32,210.19
+2024-04-04,Chargeur Rapide,Téléphonie,Centre,Omar Mansouri,14.0,32.22,451.08,178.0
+2024-08-29,Imprimante Laser,Informatique,Est,Sonia Trabelsi,3.0,238.95,716.85,155.38
+2023-05-26,Chaise de Bureau,Mobilier,Nord,Ahmed Ben Ali,17.0,273.48,4649.16,1724.19
+2024-11-21,Tablette,Téléphonie,Sud,Ahmed Ben Ali,4.0,452.19,1808.76,450.41
+2023-01-07,Tapis de Sol,Mobilier,Ouest,Ahmed Ben Ali,8.0,65.54,524.32,207.37
+2024-02-17,Chaise de Bureau,Mobilier,Est,Omar Mansouri,5.0,272.13,1360.65,542.63
+2024-02-07,Smartphone,Téléphonie,Nord,Omar Mansouri,7.0,865.68,6059.76,1842.81
+2024-06-03,Chargeur Rapide,Téléphonie,Nord,Rania Chabbi,16.0,31.8,508.8,221.19
+2023-03-19,Smartphone,Téléphonie,Centre,Omar Mansouri,20.0,832.44,16648.8,5404.53
+2023-04-23,Écran 24 pouces,Informatique,Nord,Rania Chabbi,11.0,314.8,3462.8,944.27
+2024-06-04,Smartphone,Téléphonie,Nord,Mehdi Jlassi,10.0,795.64,7956.4,2182.26
+2023-09-02,Ordinateur Portable,Informatique,Sud,Ahmed Ben Ali,14.0,1107.84,15509.76,4008.07
+2024-02-28,Smartphone,Téléphonie,Ouest,Ahmed Ben Ali,5.0,765.88,3829.4,1166.17
+2023-09-16,Étagère Modulable,Mobilier,Nord,Rania Chabbi,1.0,125.98,125.98,35.99
+2024-02-28,Ordinateur Portable,Informatique,Sud,Omar Mansouri,12.0,1229.43,14753.16,3686.62
+2024-04-09,Smartphone,Téléphonie,Centre,Rania Chabbi,19.0,891.19,16932.61,4553.3
+2024-05-29,Tapis de Sol,Mobilier,Est,Ahmed Ben Ali,10.0,63.28,632.8,220.33
+2024-11-21,Étagère Modulable,Mobilier,Centre,Omar Mansouri,1.0,131.99,131.99,45.81
+2023-02-10,Tapis de Sol,Mobilier,Nord,Rania Chabbi,17.0,62.22,1057.74,427.58
+2024-08-24,Chaise de Bureau,Mobilier,Centre,Sonia Trabelsi,16.0,273.12,4369.92,1863.34
+2023-10-03,Coque Protection,Téléphonie,Nord,Sonia Trabelsi,16.0,15.06,240.96,142.07
+2023-10-30,Coque Protection,Téléphonie,Sud,Sonia Trabelsi,20.0,16.07,321.4,215.81
+2024-05-05,Coque Protection,Téléphonie,Ouest,Omar Mansouri,17.0,16.27,276.59,184.36
+2024-01-19,Tablette,Téléphonie,Ouest,Omar Mansouri,17.0,418.57,7115.69,2208.1
+2024-02-07,Chargeur Rapide,Téléphonie,Sud,Sonia Trabelsi,1.0,36.79,36.79,18.93
+2024-12-13,Ordinateur Portable,Informatique,Centre,Rania Chabbi,16.0,1081.42,17302.72,4133.31
+2023-02-17,Écran 24 pouces,Informatique,Ouest,Omar Mansouri,3.0,317.15,951.45,297.27
+2024-07-05,Clavier Mécanique,Informatique,Est,Mehdi Jlassi,10.0,90.29,902.9,307.63
+2024-08-21,Tablette,Téléphonie,Centre,Rania Chabbi,12.0,,5096.88,1581.56
+2023-10-20,Bureau Ergonomique,Mobilier,Nord,Ahmed Ben Ali,19.0,359.65,6833.35,2562.93
+2023-01-17,Écran 24 pouces,Informatique,Centre,Sonia Trabelsi,13.0,347.45,4516.85,1188.56
+2023-10-01,Lampe de Bureau,Mobilier,Est,Ahmed Ben Ali,10.0,54.28,542.8,224.81
+2023-06-11,Tablette,Téléphonie,Ouest,Rania Chabbi,7.0,473.03,3311.21,836.96
+2023-10-01,Smartphone,Téléphonie,Est,Omar Mansouri,19.0,766.94,14571.86,4573.11
+2023-02-10,Tapis de Sol,Mobilier,Est,Sonia Trabelsi,8.0,67.17,537.36,195.23
+2024-04-27,Lampe de Bureau,Mobilier,Centre,Sonia Trabelsi,8.0,56.98,455.84,196.96
+2024-11-29,Lampe de Bureau,Mobilier,Centre,Ahmed Ben Ali,15.0,59.87,898.05,344.33
+2023-05-24,Écouteurs Bluetooth,Téléphonie,Est,Sonia Trabelsi,1.0,75.22,75.22,27.7
+2023-01-22,Ordinateur Portable,Informatique,Est,Sonia Trabelsi,5.0,1268.87,6344.35,1445.82
+2023-12-18,Chaise de Bureau,Mobilier,Nord,Omar Mansouri,6.0,263.27,1579.62,637.64
+2024-05-16,Chargeur Rapide,Téléphonie,Est,Omar Mansouri,13.0,35.78,465.14,214.78
+2023-05-06,Étagère Modulable,Mobilier,Ouest,Ahmed Ben Ali,7.0,123.4,863.8,293.36
+2024-05-01,Chargeur Rapide,Téléphonie,Sud,Mehdi Jlassi,17.0,37.61,639.37,281.08
+2024-06-20,Écouteurs Bluetooth,Téléphonie,Sud,Omar Mansouri,15.0,75.41,1131.15,494.38
+2024-10-01,Lampe de Bureau,Mobilier,Sud,Rania Chabbi,2.0,54.02,108.04,47.78
+2023-10-07,Écouteurs Bluetooth,Téléphonie,Centre,Sonia Trabelsi,14.0,72.55,1015.7,456.31
+2024-03-09,Souris Sans Fil,Informatique,Est,Sonia Trabelsi,10.0,41.6,416.0,134.18
+2024-05-09,Souris Sans Fil,Informatique,Est,Rania Chabbi,3.0,41.54,124.62,49.38
+2024-04-25,Écouteurs Bluetooth,Téléphonie,Ouest,Mehdi Jlassi,6.0,86.35,518.1,191.85
+2023-07-10,Souris Sans Fil,Informatique,Centre,Ahmed Ben Ali,8.0,44.13,353.04,139.93
+2023-10-05,Tapis de Sol,Mobilier,Centre,Mehdi Jlassi,5.0,59.92,299.6,122.08
+2024-04-28,Ordinateur Portable,Informatique,Est,Rania Chabbi,6.0,1264.55,7587.3,2048.09
+2024-07-21,Écran 24 pouces,Informatique,Centre,Sonia Trabelsi,8.0,309.03,2472.24,619.04
+2024-10-10,Chaise de Bureau,Mobilier,Nord,Rania Chabbi,6.0,301.25,1807.5,769.98
+2024-05-05,Chargeur Rapide,Téléphonie,Ouest,Rania Chabbi,19.0,32.02,608.38,312.57
+2023-09-28,Lampe de Bureau,Mobilier,Centre,Sonia Trabelsi,14.0,50.76,710.64,273.83
+2023-04-06,Chaise de Bureau,Mobilier,Ouest,Mehdi Jlassi,3.0,307.15,921.45,339.41
+2024-08-07,Coque Protection,Téléphonie,Ouest,Sonia Trabelsi,16.0,15.92,254.72,138.64
+2024-12-07,Clavier Mécanique,Informatique,Sud,Sonia Trabelsi,16.0,85.02,1360.32,419.06
+2023-02-14,Smartphone,Téléphonie,Ouest,Rania Chabbi,13.0,933.03,12129.39,3958.01
+2023-09-02,Imprimante Laser,Informatique,Nord,Sonia Trabelsi,12.0,259.67,3116.04,687.76
+2024-01-25,Clavier Mécanique,Informatique,Sud,Mehdi Jlassi,10.0,84.88,848.8,227.59
+2024-07-27,Tapis de Sol,Mobilier,Ouest,Omar Mansouri,5.0,70.53,352.65,123.42
+2023-11-17,Bureau Ergonomique,Mobilier,Est,Mehdi Jlassi,5.0,394.2,1971.0,684.52
+2023-03-22,Souris Sans Fil,Informatique,Ouest,Ahmed Ben Ali,18.0,47.39,853.02,265.27
+2024-11-27,Tablette,Téléphonie,Centre,Ahmed Ben Ali,13.0,439.35,5711.55,1771.64
+2024-06-01,Écouteurs Bluetooth,Téléphonie,Sud,Sonia Trabelsi,19.0,76.68,1456.92,504.19
+2023-02-15,Chaise de Bureau,Mobilier,Ouest,Ahmed Ben Ali,17.0,314.68,5349.56,2056.28
+2023-05-13,Tablette,Téléphonie,Centre,Sonia Trabelsi,17.0,455.29,7739.93,2195.14
+2023-11-08,Ordinateur Portable,Informatique,Ouest,Mehdi Jlassi,20.0,1171.17,23423.4,6492.14
+2023-12-25,Écran 24 pouces,Informatique,Nord,Ahmed Ben Ali,1.0,348.78,348.78,88.85
+2024-12-01,Tapis de Sol,Mobilier,Est,Sonia Trabelsi,3.0,64.14,192.42,64.31
+2024-08-25,Chaise de Bureau,Mobilier,Est,Omar Mansouri,14.0,270.63,3788.82,1283.93
+2024-01-07,Tapis de Sol,Mobilier,Est,Sonia Trabelsi,2.0,61.63,123.26,47.79
+2024-07-21,Lampe de Bureau,Mobilier,Nord,Rania Chabbi,19.0,56.67,1076.73,428.01
+2023-11-19,Étagère Modulable,Mobilier,Ouest,Omar Mansouri,2.0,128.77,257.54,96.51
+2024-01-20,Écouteurs Bluetooth,Téléphonie,Nord,Ahmed Ben Ali,13.0,79.25,1030.25,384.68
+2023-12-11,Souris Sans Fil,Informatique,Nord,Rania Chabbi,4.0,43.73,174.92,58.36
+2023-10-27,Chaise de Bureau,Mobilier,Sud,Rania Chabbi,4.0,311.62,1246.48,484.19
+2023-09-02,Imprimante Laser,Informatique,Ouest,Sonia Trabelsi,10.0,247.86,2478.6,615.47
+2024-06-05,Écouteurs Bluetooth,Téléphonie,Nord,Ahmed Ben Ali,4.0,73.51,294.04,105.62
+2023-05-16,Tablette,Téléphonie,Centre,Rania Chabbi,12.0,454.17,5450.04,1327.05
+2024-06-26,Clavier Mécanique,Informatique,Ouest,Sonia Trabelsi,9.0,83.72,753.48,235.99
+2024-12-19,Chargeur Rapide,Téléphonie,Ouest,Sonia Trabelsi,15.0,35.62,534.3,262.75
+2024-01-29,Étagère Modulable,Mobilier,Centre,Rania Chabbi,8.0,131.1,1048.8,387.88
+2024-08-25,Smartphone,Téléphonie,Nord,Sonia Trabelsi,9.0,773.91,6965.19,2241.08
+2023-02-09,Étagère Modulable,Mobilier,Ouest,Sonia Trabelsi,7.0,127.6,893.2,291.25
+2024-12-09,Écran 24 pouces,Informatique,Est,Omar Mansouri,12.0,318.29,3819.48,1079.38
+2023-12-21,Tapis de Sol,Mobilier,Ouest,Mehdi Jlassi,16.0,61.28,980.48,409.24
+2023-07-04,Chargeur Rapide,Téléphonie,Est,Mehdi Jlassi,4.0,32.06,128.24,60.49
+2024-10-08,Ordinateur Portable,Informatique,Sud,Ahmed Ben Ali,2.0,1286.31,2572.62,560.35
+2024-11-02,Smartphone,Téléphonie,Est,Ahmed Ben Ali,12.0,839.28,10071.36,2930.79
+2024-03-15,Imprimante Laser,Informatique,Centre,Ahmed Ben Ali,9.0,260.62,2345.58,527.89
+2023-08-05,Tapis de Sol,Mobilier,Centre,Sonia Trabelsi,10.0,63.69,636.9,254.49
+2023-03-22,Chargeur Rapide,Téléphonie,Est,Omar Mansouri,12.0,35.54,426.48,203.69
+2023-05-04,Étagère Modulable,Mobilier,Ouest,Sonia Trabelsi,16.0,109.7,1755.2,558.9
+2023-09-05,Chaise de Bureau,Mobilier,Ouest,Rania Chabbi,18.0,304.97,5489.46,2205.28
+2023-06-20,Tablette,Téléphonie,Ouest,Rania Chabbi,7.0,482.82,3379.74,1022.7
+2024-06-27,Tablette,Téléphonie,Centre,Sonia Trabelsi,6.0,420.76,2524.56,704.02
+2023-03-27,Imprimante Laser,Informatique,Nord,Omar Mansouri,7.0,273.72,1916.04,377.95
+2024-05-04,Souris Sans Fil,Informatique,Nord,Rania Chabbi,16.0,41.17,658.72,239.51
+2024-06-21,Coque Protection,Téléphonie,Est,Ahmed Ben Ali,7.0,14.39,100.73,57.92
+2023-11-08,Écouteurs Bluetooth,Téléphonie,Nord,Ahmed Ben Ali,8.0,85.12,680.96,242.61
+2024-03-16,Souris Sans Fil,Informatique,Nord,Omar Mansouri,7.0,44.37,310.59,121.36
+2024-02-12,Smartphone,Téléphonie,Est,Sonia Trabelsi,4.0,769.41,3077.64,836.33
+2023-03-13,Imprimante Laser,Informatique,Ouest,Mehdi Jlassi,17.0,238.36,4052.12,758.43
+2024-12-11,Tapis de Sol,Mobilier,Nord,Mehdi Jlassi,1.0,68.37,68.37,25.02
+2024-02-20,Écouteurs Bluetooth,Téléphonie,Centre,Sonia Trabelsi,8.0,75.84,606.72,266.57
+2023-08-28,Étagère Modulable,Mobilier,Centre,Mehdi Jlassi,19.0,122.35,2324.65,806.84
+2024-10-15,Clavier Mécanique,Informatique,Est,Omar Mansouri,8.0,82.26,658.08,179.71
+2024-05-20,Écouteurs Bluetooth,Téléphonie,Centre,Omar Mansouri,15.0,81.86,1227.9,547.45
+2024-03-15,Étagère Modulable,Mobilier,Sud,Rania Chabbi,9.0,115.75,1041.75,321.46
+2023-08-19,Étagère Modulable,Mobilier,Nord,Rania Chabbi,4.0,123.55,494.2,146.16
+2023-09-25,Smartphone,Téléphonie,Centre,Rania Chabbi,15.0,781.76,11726.4,4025.89
+2024-11-17,Écran 24 pouces,Informatique,Est,Rania Chabbi,3.0,348.73,1046.19,329.91
+2024-12-25,Clavier Mécanique,Informatique,Ouest,Ahmed Ben Ali,18.0,87.45,1574.1,460.4
+2023-07-25,Clavier Mécanique,Informatique,Centre,Mehdi Jlassi,17.0,89.03,1513.51,423.07
+2023-05-03,Souris Sans Fil,Informatique,Sud,Mehdi Jlassi,20.0,40.86,817.2,314.84
+2024-05-09,Bureau Ergonomique,Mobilier,Ouest,Ahmed Ben Ali,1.0,382.45,382.45,130.3
+2023-11-07,Tapis de Sol,Mobilier,Nord,Sonia Trabelsi,7.0,71.01,497.07,167.2
+2024-02-28,Smartphone,Téléphonie,Ouest,Rania Chabbi,14.0,889.03,12446.42,3523.95
+2023-01-20,Imprimante Laser,Informatique,Sud,Sonia Trabelsi,18.0,272.01,4896.18,1112.34
+2024-10-23,Chaise de Bureau,Mobilier,Ouest,Rania Chabbi,1.0,266.4,266.4,92.78
+2024-05-11,Clavier Mécanique,Informatique,Sud,Rania Chabbi,18.0,89.1,1603.8,480.41
+2023-11-02,Étagère Modulable,Mobilier,Centre,Omar Mansouri,16.0,128.77,2060.32,669.0
+2024-04-10,Smartphone,Téléphonie,Est,Rania Chabbi,9.0,892.84,8035.56,2650.72
+2024-09-30,Chaise de Bureau,Mobilier,Ouest,Ahmed Ben Ali,11.0,310.44,3414.84,1437.53
+2024-03-28,Bureau Ergonomique,Mobilier,Est,Mehdi Jlassi,19.0,346.27,6579.13,2307.76
+2023-10-26,Étagère Modulable,Mobilier,Nord,Rania Chabbi,16.0,111.34,1781.44,553.1
+2023-12-10,Smartphone,Téléphonie,Centre,Ahmed Ben Ali,5.0,790.64,3953.2,1144.35
+2024-12-13,Étagère Modulable,Mobilier,Sud,Rania Chabbi,15.0,122.77,1841.55,681.7
+2023-12-27,Écran 24 pouces,Informatique,Sud,Omar Mansouri,9.0,331.38,2982.42,890.43
+2023-10-30,Ordinateur Portable,Informatique,Ouest,Mehdi Jlassi,1.0,1215.82,1215.82,320.9
+2024-07-23,Smartphone,Téléphonie,Nord,Mehdi Jlassi,19.0,803.45,15265.55,4482.27
+2024-11-03,Tapis de Sol,Mobilier,Centre,Sonia Trabelsi,,59.56,655.16,261.18
+2023-04-06,Étagère Modulable,Mobilier,Sud,Mehdi Jlassi,8.0,127.36,1018.88,300.66
+2024-09-26,Lampe de Bureau,Mobilier,Ouest,Sonia Trabelsi,8.0,49.85,398.8,190.02
+2024-01-16,Bureau Ergonomique,Mobilier,Sud,Ahmed Ben Ali,13.0,389.55,5064.15,1892.62
+2024-03-15,Ordinateur Portable,Informatique,Centre,Mehdi Jlassi,8.0,1216.96,9735.68,2205.6
+2023-02-24,Clavier Mécanique,Informatique,Sud,Omar Mansouri,10.0,81.62,816.2,226.36
+2024-12-27,Écran 24 pouces,Informatique,Est,Omar Mansouri,,342.14,3421.4,886.32
+2024-04-06,Lampe de Bureau,Mobilier,Centre,Mehdi Jlassi,20.0,56.98,1139.6,423.9
+2023-02-06,Chargeur Rapide,Téléphonie,Ouest,Sonia Trabelsi,11.0,33.24,365.64,185.07
+2023-11-25,Écran 24 pouces,Informatique,Est,Sonia Trabelsi,17.0,302.15,5136.55,1352.16
+2023-09-15,Écran 24 pouces,Informatique,Ouest,Omar Mansouri,20.0,300.52,6010.4,1484.48
+2024-03-25,Chargeur Rapide,Téléphonie,Centre,Omar Mansouri,6.0,34.05,204.3,103.46
+2023-09-17,Ordinateur Portable,Informatique,Sud,Mehdi Jlassi,12.0,1286.91,15442.92,3336.99
+2024-09-24,Clavier Mécanique,Informatique,Centre,Rania Chabbi,5.0,82.99,414.95,136.86
+2024-07-10,Étagère Modulable,Mobilier,Est,Omar Mansouri,2.0,,252.48,81.85
+2023-06-17,Écouteurs Bluetooth,Téléphonie,Est,Omar Mansouri,17.0,83.47,1418.99,605.19
+2023-04-11,Ordinateur Portable,Informatique,Centre,Ahmed Ben Ali,3.0,1302.33,3906.99,1078.92
+2023-05-14,Chargeur Rapide,Téléphonie,Nord,Omar Mansouri,18.0,35.43,637.74,301.62
+2024-03-24,Tapis de Sol,Mobilier,Ouest,Ahmed Ben Ali,1.0,71.15,71.15,27.92
+2023-11-26,Lampe de Bureau,Mobilier,Est,Rania Chabbi,15.0,55.37,830.55,334.1
+2024-10-27,Smartphone,Téléphonie,Sud,Sonia Trabelsi,2.0,813.77,1627.54,536.57
+2024-09-11,Smartphone,Téléphonie,Centre,Ahmed Ben Ali,1.0,778.81,778.81,265.08
+2024-06-01,Écouteurs Bluetooth,Téléphonie,Est,Ahmed Ben Ali,20.0,81.18,1623.6,733.98
+2024-02-26,Lampe de Bureau,Mobilier,Sud,Mehdi Jlassi,6.0,58.16,348.96,129.33
+2024-03-11,Chaise de Bureau,Mobilier,Centre,Mehdi Jlassi,12.0,301.77,3621.24,1281.5
+2024-11-26,Lampe de Bureau,Mobilier,Ouest,Sonia Trabelsi,15.0,,894.15,429.7
+2023-11-10,Écouteurs Bluetooth,Téléphonie,Centre,Rania Chabbi,6.0,82.0,492.0,188.04
+2023-09-28,Lampe de Bureau,Mobilier,Nord,Rania Chabbi,18.0,50.87,915.66,433.3
+2024-08-30,Écran 24 pouces,Informatique,Centre,Rania Chabbi,1.0,288.52,288.52,76.99
+2024-10-23,Tablette,Téléphonie,Est,Rania Chabbi,15.0,483.27,7249.05,2196.09
+2023-03-05,Étagère Modulable,Mobilier,Centre,Omar Mansouri,7.0,121.74,852.18,251.68
+2024-01-27,Coque Protection,Téléphonie,Sud,Rania Chabbi,19.0,13.93,264.67,156.95
+2023-04-13,Étagère Modulable,Mobilier,Ouest,Ahmed Ben Ali,17.0,129.85,2207.45,622.54
+2024-02-29,Bureau Ergonomique,Mobilier,Nord,Rania Chabbi,20.0,373.02,7460.4,2964.84
+2023-11-12,Écouteurs Bluetooth,Téléphonie,Est,Mehdi Jlassi,4.0,73.19,292.76,106.12
+2023-04-23,Bureau Ergonomique,Mobilier,Nord,Sonia Trabelsi,1.0,369.23,369.23,140.41
+2024-05-15,Smartphone,Téléphonie,Ouest,Mehdi Jlassi,18.0,923.73,16627.14,5430.2
+2023-10-01,Chaise de Bureau,Mobilier,Nord,Omar Mansouri,6.0,291.98,1751.88,614.75
+2023-03-24,Bureau Ergonomique,Mobilier,,Ahmed Ben Ali,13.0,370.82,4820.66,1713.91
+2024-10-28,Imprimante Laser,Informatique,Centre,Omar Mansouri,16.0,248.24,3971.84,959.19
+2024-05-01,Écouteurs Bluetooth,Téléphonie,Est,Sonia Trabelsi,9.0,83.2,748.8,301.43
+2023-06-18,Tablette,Téléphonie,Nord,Rania Chabbi,9.0,488.39,4395.51,1288.3
+2024-07-25,Imprimante Laser,Informatique,Sud,Mehdi Jlassi,10.0,260.25,2602.5,605.23
+2024-08-16,Smartphone,Téléphonie,Sud,Ahmed Ben Ali,10.0,820.54,8205.4,2399.22
+2023-02-26,Imprimante Laser,Informatique,Sud,Ahmed Ben Ali,1.0,260.4,260.4,60.75
+2024-05-21,Coque Protection,Téléphonie,Ouest,Mehdi Jlassi,18.0,13.52,243.36,128.82
+2024-03-26,Smartphone,Téléphonie,Ouest,Omar Mansouri,5.0,816.07,4080.35,1262.01
+2024-08-14,Chargeur Rapide,Téléphonie,Sud,Sonia Trabelsi,16.0,33.07,529.12,210.12
+2023-01-07,Tablette,Téléphonie,Sud,Sonia Trabelsi,3.0,468.65,1405.95,323.71
+2024-05-10,Smartphone,Téléphonie,Est,Omar Mansouri,18.0,829.13,14924.34,5058.71
+2024-10-11,Clavier Mécanique,Informatique,Ouest,Mehdi Jlassi,12.0,82.0,984.0,251.38
+2023-07-13,Chaise de Bureau,Mobilier,Sud,Omar Mansouri,13.0,274.55,3569.15,1468.39
+2023-11-24,Imprimante Laser,Informatique,Nord,Omar Mansouri,12.0,230.97,2771.64,641.47
+2024-10-04,Chargeur Rapide,Téléphonie,Est,Mehdi Jlassi,16.0,33.21,531.36,261.16
+2023-08-01,Bureau Ergonomique,Mobilier,Sud,Mehdi Jlassi,3.0,353.94,1061.82,335.27
+2024-03-03,Imprimante Laser,Informatique,Sud,Sonia Trabelsi,11.0,236.5,2601.5,584.31
+2023-08-12,Écouteurs Bluetooth,Téléphonie,Est,Mehdi Jlassi,6.0,80.67,484.02,220.54
+2024-07-18,Clavier Mécanique,Informatique,Ouest,Sonia Trabelsi,20.0,89.15,1783.0,595.77
+2023-09-01,Écouteurs Bluetooth,Téléphonie,Centre,Mehdi Jlassi,15.0,74.8,1122.0,413.68
+2024-04-07,Clavier Mécanique,Informatique,Ouest,Ahmed Ben Ali,11.0,91.99,1011.89,322.65
+2023-04-28,Lampe de Bureau,Mobilier,Sud,Mehdi Jlassi,4.0,55.87,223.48,105.94
+2023-04-26,Ordinateur Portable,Informatique,Ouest,Omar Mansouri,1.0,1137.76,1137.76,247.52
+2023-11-09,Coque Protection,Téléphonie,Centre,Ahmed Ben Ali,20.0,16.38,327.6,172.93
+2024-09-02,Ordinateur Portable,Informatique,Est,Sonia Trabelsi,5.0,1209.65,6048.25,1647.47
+2023-12-14,Smartphone,Téléphonie,Nord,Sonia Trabelsi,5.0,861.27,4306.35,1253.45
+2023-08-30,Tablette,Téléphonie,Nord,Mehdi Jlassi,8.0,407.54,3260.32,994.06
+2023-11-03,Écouteurs Bluetooth,Téléphonie,Nord,Mehdi Jlassi,11.0,81.75,899.25,411.49
+2024-04-18,Écran 24 pouces,Informatique,Ouest,Sonia Trabelsi,6.0,328.99,1973.94,541.45
+2024-08-31,Ordinateur Portable,Informatique,Ouest,Omar Mansouri,2.0,1138.74,2277.48,491.52
+2023-04-10,Tablette,Téléphonie,Est,Mehdi Jlassi,18.0,489.51,8811.18,2560.99
+2024-07-21,Souris Sans Fil,Informatique,Centre,Omar Mansouri,11.0,48.27,530.97,158.65
+2024-10-18,Clavier Mécanique,Informatique,Centre,Omar Mansouri,5.0,83.15,415.75,129.38
+2023-02-03,Écran 24 pouces,Informatique,Est,Mehdi Jlassi,15.0,292.56,4388.4,1130.49
+2024-12-31,Smartphone,Téléphonie,Ouest,Omar Mansouri,15.0,790.32,11854.8,3975.88
+2023-11-14,Écouteurs Bluetooth,Téléphonie,Ouest,Ahmed Ben Ali,2.0,76.93,153.86,57.61
+2023-09-07,Chargeur Rapide,Téléphonie,Sud,Omar Mansouri,6.0,33.82,202.92,89.3
+2023-07-22,Clavier Mécanique,Informatique,Centre,Sonia Trabelsi,3.0,83.25,249.75,81.06
+2024-12-17,Tablette,Téléphonie,Est,Omar Mansouri,18.0,449.44,8089.92,1909.35
+2023-01-30,Chaise de Bureau,Mobilier,Centre,Sonia Trabelsi,15.0,295.35,4430.25,1627.35
+2024-04-20,Écran 24 pouces,Informatique,Est,Omar Mansouri,5.0,308.01,1540.05,459.46
+2024-06-16,Tablette,Téléphonie,Est,Rania Chabbi,3.0,457.27,1371.81,370.99
+2024-01-20,Tablette,Téléphonie,Sud,Omar Mansouri,13.0,412.71,5365.23,1500.16
+2023-06-20,Smartphone,Téléphonie,Sud,Mehdi Jlassi,4.0,917.03,3668.12,1157.92
+2023-03-04,Chargeur Rapide,Téléphonie,Centre,Sonia Trabelsi,14.0,35.39,495.46,192.65
+2024-06-11,Écouteurs Bluetooth,Téléphonie,Ouest,Mehdi Jlassi,16.0,71.47,1143.52,518.5
+2024-04-25,Lampe de Bureau,Mobilier,Est,Sonia Trabelsi,12.0,52.94,635.28,230.45
+2024-05-15,Souris Sans Fil,Informatique,Centre,Rania Chabbi,2.0,44.58,89.16,31.33
+2023-09-15,Écran 24 pouces,Informatique,Nord,Sonia Trabelsi,11.0,295.65,3252.15,920.4
+2024-01-07,Souris Sans Fil,Informatique,Est,Omar Mansouri,12.0,41.04,492.48,160.78
+2023-05-26,Smartphone,Téléphonie,Est,Mehdi Jlassi,15.0,898.33,13474.95,4068.09
+2023-12-02,Étagère Modulable,Mobilier,Centre,Rania Chabbi,4.0,124.33,497.32,174.8
+2024-03-13,Chargeur Rapide,Téléphonie,Est,Ahmed Ben Ali,13.0,36.18,470.34,191.64
+2024-01-13,Écran 24 pouces,Informatique,Est,Omar Mansouri,10.0,335.33,3353.3,866.42
+2024-04-05,Étagère Modulable,Mobilier,Est,Ahmed Ben Ali,18.0,125.39,2257.02,675.66
+2024-07-26,Tablette,Téléphonie,Est,Sonia Trabelsi,17.0,413.41,7027.97,1994.59
+2023-12-01,Tablette,Téléphonie,Centre,Ahmed Ben Ali,10.0,467.88,4678.8,1350.43
+2023-02-20,Tapis de Sol,Mobilier,Centre,Rania Chabbi,10.0,68.58,685.8,239.5
+2023-11-28,Souris Sans Fil,Informatique,Ouest,Omar Mansouri,1.0,46.42,46.42,16.45
+2024-02-25,Smartphone,Téléphonie,Ouest,Ahmed Ben Ali,10.0,867.07,8670.7,2485.44
+2024-10-20,Clavier Mécanique,Informatique,Ouest,Rania Chabbi,6.0,94.54,567.24,147.87
+2023-12-25,Imprimante Laser,Informatique,Ouest,Sonia Trabelsi,20.0,260.44,5208.8,1003.17
+2023-11-06,Ordinateur Portable,Informatique,Centre,Sonia Trabelsi,9.0,1090.92,9818.28,2126.54
+2024-07-25,Lampe de Bureau,Mobilier,Ouest,Omar Mansouri,20.0,58.2,1164.0,448.65
+2024-04-16,Smartphone,Téléphonie,Sud,Mehdi Jlassi,7.0,924.36,6470.52,2072.2
+2024-10-22,Étagère Modulable,Mobilier,Nord,Omar Mansouri,20.0,120.17,2403.4,784.25
+2024-12-12,Écran 24 pouces,Informatique,Ouest,Mehdi Jlassi,6.0,349.73,2098.38,670.17
+2024-04-13,Coque Protection,Téléphonie,Ouest,Omar Mansouri,17.0,13.84,235.28,124.83
+2023-06-02,Tapis de Sol,Mobilier,,Sonia Trabelsi,3.0,59.28,177.84,73.51
+2024-10-12,Chargeur Rapide,Téléphonie,Est,Sonia Trabelsi,10.0,35.8,358.0,141.45
+2024-10-22,Bureau Ergonomique,Mobilier,Ouest,Mehdi Jlassi,14.0,350.05,4900.7,1508.7
+2024-12-19,Tapis de Sol,Mobilier,Est,Omar Mansouri,1.0,65.22,65.22,22.49
+2024-10-19,Chaise de Bureau,Mobilier,Ouest,Rania Chabbi,6.0,303.5,1821.0,661.29
+2023-08-15,Chaise de Bureau,Mobilier,Sud,Ahmed Ben Ali,9.0,293.09,2637.81,1027.64
+2023-10-12,Clavier Mécanique,Informatique,Centre,Rania Chabbi,16.0,,1557.6,463.08
+2024-02-28,Tablette,Téléphonie,Nord,Omar Mansouri,8.0,456.48,3651.84,888.26
+2024-08-20,Coque Protection,Téléphonie,Centre,Mehdi Jlassi,9.0,14.11,126.99,81.14
+2024-02-06,Imprimante Laser,Informatique,Nord,Sonia Trabelsi,16.0,244.29,3908.64,793.11
+2024-03-22,Coque Protection,Téléphonie,Centre,Ahmed Ben Ali,13.0,16.2,210.6,114.61
+2023-02-26,Étagère Modulable,Mobilier,Nord,Omar Mansouri,5.0,115.3,576.5,170.95
+2024-03-01,Ordinateur Portable,Informatique,Sud,Rania Chabbi,13.0,1297.16,16863.08,4322.11
+2023-07-24,Lampe de Bureau,Mobilier,Centre,Sonia Trabelsi,9.0,50.07,450.63,188.16
+2024-06-22,Souris Sans Fil,Informatique,Nord,Rania Chabbi,15.0,47.5,712.5,250.37
+2024-12-09,Tapis de Sol,Mobilier,Centre,Rania Chabbi,9.0,59.11,531.99,176.34
+2023-09-18,Écouteurs Bluetooth,Téléphonie,Est,Ahmed Ben Ali,15.0,85.34,1280.1,539.32
+2023-02-27,Écran 24 pouces,Informatique,Nord,Mehdi Jlassi,13.0,305.14,3966.82,1014.41
+2023-10-13,Écouteurs Bluetooth,Téléphonie,Sud,Ahmed Ben Ali,15.0,83.87,1258.05,556.96
+2023-01-22,Coque Protection,Téléphonie,Centre,Sonia Trabelsi,19.0,14.16,269.04,140.65
+2023-03-19,Clavier Mécanique,Informatique,Sud,Rania Chabbi,18.0,86.61,1558.98,508.48
+2023-10-26,Chargeur Rapide,Téléphonie,Est,Rania Chabbi,16.0,38.36,613.76,254.96
+2024-01-19,Tablette,Téléphonie,Ouest,Omar Mansouri,17.0,418.57,7115.69,2208.1
+2024-12-22,Écran 24 pouces,Informatique,Sud,Mehdi Jlassi,3.0,324.95,974.85,297.48
+2024-10-20,Bureau Ergonomique,Mobilier,Centre,Mehdi Jlassi,11.0,353.47,3888.17,1184.61
+2023-01-21,Coque Protection,Téléphonie,Sud,Sonia Trabelsi,5.0,14.92,74.6,39.58
+2023-08-04,Chaise de Bureau,Mobilier,Est,Sonia Trabelsi,9.0,290.31,2612.79,918.73
+2024-04-25,Tapis de Sol,Mobilier,Sud,Mehdi Jlassi,19.0,71.3,1354.7,508.87
+2024-10-19,Ordinateur Portable,Informatique,Centre,Ahmed Ben Ali,3.0,1306.85,3920.55,1029.6
+2024-09-26,Chargeur Rapide,Téléphonie,Est,Mehdi Jlassi,9.0,37.06,333.54,131.14
+2023-02-03,Chaise de Bureau,Mobilier,Est,Sonia Trabelsi,15.0,286.79,4301.85,1505.29
+2024-05-29,Tapis de Sol,Mobilier,Centre,Sonia Trabelsi,2.0,70.99,141.98,47.16
+2023-09-27,Smartphone,Téléphonie,Nord,Rania Chabbi,4.0,896.86,3587.44,991.3
+2023-05-24,Lampe de Bureau,Mobilier,Nord,Omar Mansouri,12.0,50.09,601.08,247.69
+2023-03-25,Imprimante Laser,Informatique,Ouest,Rania Chabbi,16.0,255.35,4085.6,875.69
+2024-07-18,Bureau Ergonomique,Mobilier,Centre,Sonia Trabelsi,5.0,374.88,1874.4,736.87
+2024-11-15,Souris Sans Fil,Informatique,Centre,Mehdi Jlassi,3.0,49.08,147.24,52.22
+2023-08-16,Chargeur Rapide,Téléphonie,Centre,Omar Mansouri,19.0,36.31,689.89,284.47
+2023-01-07,Lampe de Bureau,Mobilier,Sud,Rania Chabbi,11.0,52.56,578.16,222.09
+2024-01-18,Imprimante Laser,Informatique,Nord,Mehdi Jlassi,3.0,242.24,726.72,171.05
+2024-03-27,Écouteurs Bluetooth,Téléphonie,Nord,Rania Chabbi,7.0,86.83,607.81,272.99
+2024-08-02,Lampe de Bureau,Mobilier,Nord,Mehdi Jlassi,18.0,54.21,975.78,393.91
+2024-05-02,Chargeur Rapide,Téléphonie,Sud,Ahmed Ben Ali,15.0,32.22,483.3,243.53
+2024-07-04,Chaise de Bureau,Mobilier,Sud,Omar Mansouri,6.0,289.4,1736.4,588.63
+2023-11-17,Coque Protection,Téléphonie,Ouest,Omar Mansouri,13.0,15.63,203.19,118.9
+2024-07-03,Clavier Mécanique,Informatique,Est,Mehdi Jlassi,7.0,88.24,617.68,172.09
+2023-01-15,Imprimante Laser,Informatique,Centre,Ahmed Ben Ali,15.0,243.43,3651.45,863.33
+2024-08-12,Bureau Ergonomique,Mobilier,Ouest,Rania Chabbi,7.0,347.78,2434.46,900.79
+2023-12-20,Tablette,Téléphonie,Sud,Mehdi Jlassi,17.0,455.55,7744.35,1977.51
+2024-12-07,Tapis de Sol,Mobilier,Est,Ahmed Ben Ali,14.0,69.48,972.72,341.17
+2023-11-09,Étagère Modulable,Mobilier,Sud,Sonia Trabelsi,1.0,123.84,123.84,39.62
+2023-08-07,Chargeur Rapide,Téléphonie,Est,Sonia Trabelsi,12.0,37.67,452.04,226.56
+2023-04-10,Bureau Ergonomique,Mobilier,Ouest,Mehdi Jlassi,14.0,373.24,5225.36,2028.5
+2023-02-13,Chaise de Bureau,Mobilier,Est,Omar Mansouri,14.0,276.92,3876.88,1685.37
+2024-02-11,Lampe de Bureau,Mobilier,Ouest,Sonia Trabelsi,10.0,59.14,591.4,211.82
+2024-07-28,Lampe de Bureau,Mobilier,Centre,Omar Mansouri,18.0,49.79,896.22,424.87
+2024-07-14,Coque Protection,Téléphonie,Sud,Omar Mansouri,16.0,15.86,253.76,170.26
+2024-01-18,Écouteurs Bluetooth,Téléphonie,Centre,Rania Chabbi,4.0,75.02,300.08,104.33
+2023-01-31,Bureau Ergonomique,Mobilier,Est,Rania Chabbi,16.0,359.34,5749.44,2044.32
+2023-03-09,Smartphone,Téléphonie,Nord,Omar Mansouri,13.0,813.3,10572.9,3384.77
+2023-11-20,Tapis de Sol,Mobilier,Est,Omar Mansouri,13.0,71.36,927.68,357.07
+2024-08-13,Imprimante Laser,Informatique,Sud,Omar Mansouri,14.0,255.91,3582.74,677.13
+2023-04-20,Écran 24 pouces,Informatique,Ouest,Omar Mansouri,12.0,324.79,3897.48,1252.6
+2023-11-01,Tapis de Sol,Mobilier,Centre,Omar Mansouri,3.0,67.24,201.72,72.36
+2024-03-28,Lampe de Bureau,Mobilier,Nord,Sonia Trabelsi,9.0,55.54,499.86,236.88
+2023-10-13,Étagère Modulable,Mobilier,Nord,Mehdi Jlassi,12.0,123.4,1480.8,473.96
+2023-10-23,Bureau Ergonomique,Mobilier,Ouest,Omar Mansouri,2.0,376.57,753.14,248.93
+2024-09-01,Chaise de Bureau,Mobilier,Centre,Mehdi Jlassi,15.0,268.21,4023.15,1615.33
+2023-02-17,Écouteurs Bluetooth,Téléphonie,Est,Rania Chabbi,5.0,73.93,369.65,168.28
+2023-02-16,Bureau Ergonomique,Mobilier,Sud,Mehdi Jlassi,3.0,407.0,1221.0,474.34
+2023-02-08,Tapis de Sol,Mobilier,Sud,Rania Chabbi,6.0,70.64,423.84,138.66
+2024-04-27,Lampe de Bureau,Mobilier,Nord,Ahmed Ben Ali,19.0,50.24,954.56,372.31
+2023-09-29,Ordinateur Portable,Informatique,Nord,Omar Mansouri,14.0,1162.96,16281.44,4420.12
+2024-08-06,Chargeur Rapide,Téléphonie,Sud,Mehdi Jlassi,18.0,33.52,603.36,262.25
+2024-04-14,Clavier Mécanique,Informatique,Est,Sonia Trabelsi,8.0,93.36,746.88,226.68
+2023-02-17,Smartphone,Téléphonie,Nord,Mehdi Jlassi,12.0,828.72,9944.64,2666.17
+2023-03-01,Coque Protection,Téléphonie,Centre,Ahmed Ben Ali,11.0,13.67,150.37,92.5
+2023-01-18,Chargeur Rapide,Téléphonie,Est,Omar Mansouri,10.0,31.62,316.2,155.66
+2023-01-28,Étagère Modulable,Mobilier,Est,Sonia Trabelsi,17.0,122.57,2083.69,623.39
+2023-10-26,Chaise de Bureau,Mobilier,Ouest,Omar Mansouri,8.0,279.9,2239.2,794.81
+2024-08-26,Tablette,Téléphonie,Centre,Ahmed Ben Ali,13.0,483.35,6283.55,1821.67
+2024-07-18,Clavier Mécanique,Informatique,Centre,Ahmed Ben Ali,3.0,85.61,256.83,88.6
+2023-08-12,Tablette,Téléphonie,Nord,Sonia Trabelsi,10.0,483.73,4837.3,1122.79
+2024-12-02,Écouteurs Bluetooth,Téléphonie,Ouest,Rania Chabbi,16.0,73.74,1179.84,481.2
+2023-05-17,Écouteurs Bluetooth,Téléphonie,Sud,Rania Chabbi,20.0,77.0,1540.0,653.32
+2023-04-14,Chargeur Rapide,Téléphonie,,Omar Mansouri,2.0,36.13,72.26,36.19
+2023-08-09,Lampe de Bureau,Mobilier,Centre,Ahmed Ben Ali,12.0,,650.76,255.55
+2023-12-29,Souris Sans Fil,Informatique,Ouest,Ahmed Ben Ali,14.0,40.67,569.38,224.46
+2023-12-02,Tapis de Sol,Mobilier,Centre,Mehdi Jlassi,7.0,68.42,478.94,181.9
+2024-03-29,Étagère Modulable,Mobilier,Sud,Ahmed Ben Ali,4.0,111.36,445.44,130.38
+2024-10-16,Lampe de Bureau,Mobilier,Centre,Rania Chabbi,3.0,50.72,152.16,71.67
+2024-10-14,Étagère Modulable,Mobilier,Ouest,Ahmed Ben Ali,19.0,121.63,2310.97,747.75
+2024-01-29,Smartphone,Téléphonie,Ouest,Mehdi Jlassi,-3.0,807.12,4035.6,1263.21
+2023-07-23,Coque Protection,Téléphonie,Centre,Rania Chabbi,17.0,13.62,231.54,119.71
+2024-04-19,Bureau Ergonomique,Mobilier,Centre,Rania Chabbi,18.0,370.83,6674.94,2146.76
+2023-02-01,Clavier Mécanique,Informatique,Centre,Rania Chabbi,2.0,82.35,164.7,45.5
+2024-12-11,Imprimante Laser,Informatique,Nord,Sonia Trabelsi,9.0,260.13,2341.17,485.54
+2024-12-07,Imprimante Laser,Informatique,Ouest,Mehdi Jlassi,7.0,274.97,1924.79,468.34
+2024-08-06,Écran 24 pouces,Informatique,Centre,Omar Mansouri,2.0,327.64,655.28,179.03
+2023-08-15,Smartphone,Téléphonie,Sud,Ahmed Ben Ali,17.0,872.65,14835.05,4491.38
+2023-06-21,Tablette,Téléphonie,Est,Rania Chabbi,10.0,448.58,4485.8,1057.44
+2024-09-14,Clavier Mécanique,Informatique,Nord,Sonia Trabelsi,9.0,91.21,820.89,252.57
+2024-08-15,Coque Protection,Téléphonie,Sud,Ahmed Ben Ali,19.0,14.94,283.86,171.55
+2024-04-13,Ordinateur Portable,Informatique,Est,Sonia Trabelsi,2.0,1269.87,2539.74,708.42
+2024-04-20,Coque Protection,Téléphonie,Centre,Rania Chabbi,11.0,13.59,149.49,99.14
+2024-10-14,Imprimante Laser,Informatique,Sud,Rania Chabbi,18.0,260.28,4685.04,1049.54
+2024-07-31,Écran 24 pouces,Informatique,Centre,Rania Chabbi,18.0,309.23,5566.14,1678.03
+2024-11-23,Chaise de Bureau,Mobilier,Centre,Ahmed Ben Ali,19.0,285.47,5423.93,1770.35
+2023-05-26,Chaise de Bureau,Mobilier,Est,Ahmed Ben Ali,2.0,314.43,628.86,267.45
+2024-01-13,Coque Protection,Téléphonie,Ouest,Sonia Trabelsi,18.0,,284.04,157.39
+2024-10-31,Chargeur Rapide,Téléphonie,Nord,Omar Mansouri,10.0,38.02,380.2,150.74
+2023-12-23,Écouteurs Bluetooth,Téléphonie,Nord,Rania Chabbi,15.0,,1142.1,429.47
+2024-03-29,Coque Protection,Téléphonie,Centre,Rania Chabbi,18.0,14.84,267.12,143.88
+2023-03-28,Tapis de Sol,Mobilier,Nord,Sonia Trabelsi,6.0,68.31,409.86,134.71
+2023-04-22,Écran 24 pouces,Informatique,Sud,Sonia Trabelsi,18.0,316.71,5700.78,1558.81
+2024-03-04,Coque Protection,Téléphonie,Sud,Omar Mansouri,13.0,14.77,192.01,114.75
+2024-03-26,Tapis de Sol,Mobilier,Ouest,Mehdi Jlassi,6.0,64.95,389.7,147.98
+2023-12-23,Smartphone,Téléphonie,Ouest,Omar Mansouri,6.0,903.34,5420.04,1726.49
+2024-05-05,Tapis de Sol,Mobilier,Sud,Omar Mansouri,7.0,63.66,445.62,156.09
+2024-03-14,Clavier Mécanique,Informatique,Ouest,Sonia Trabelsi,2.0,84.73,169.46,48.2
+2023-03-25,Chargeur Rapide,Téléphonie,Ouest,Omar Mansouri,12.0,32.05,384.6,176.4
+2023-03-20,Écouteurs Bluetooth,Téléphonie,Ouest,Omar Mansouri,12.0,71.98,863.76,382.75
+2023-02-22,Souris Sans Fil,Informatique,Ouest,Mehdi Jlassi,2.0,40.53,81.06,30.68
+2023-12-19,Chaise de Bureau,Mobilier,Nord,Omar Mansouri,2.0,315.21,630.42,208.59
+2024-06-15,Imprimante Laser,Informatique,Nord,Rania Chabbi,3.0,246.53,739.59,186.88
+2023-10-16,Lampe de Bureau,Mobilier,Ouest,Omar Mansouri,17.0,54.11,919.87,347.18
+2024-08-03,Tapis de Sol,Mobilier,Est,Sonia Trabelsi,16.0,63.64,1018.24,435.05
+2024-07-13,Smartphone,Téléphonie,Est,Omar Mansouri,16.0,797.68,12762.88,3537.7
+2024-05-14,Écran 24 pouces,Informatique,Est,Rania Chabbi,16.0,289.86,4637.76,1234.73
+2023-10-15,Tapis de Sol,Mobilier,Centre,Omar Mansouri,2.0,60.83,121.66,51.09
+2024-06-14,Tablette,Téléphonie,Centre,Ahmed Ben Ali,9.0,474.75,4272.75,1224.26
+2024-11-06,Bureau Ergonomique,Mobilier,Sud,Ahmed Ben Ali,2.0,365.48,730.96,251.29
+2024-08-04,Coque Protection,Téléphonie,Nord,Mehdi Jlassi,10.0,14.86,148.6,92.94
+2023-05-04,Chargeur Rapide,Téléphonie,Est,Sonia Trabelsi,15.0,33.66,504.9,211.19
+2024-02-23,Smartphone,Téléphonie,Est,Ahmed Ben Ali,6.0,821.07,4926.42,1563.8
+2023-11-03,Coque Protection,Téléphonie,Est,Omar Mansouri,17.0,15.1,256.7,163.67
+2024-04-21,Étagère Modulable,Mobilier,Est,Mehdi Jlassi,11.0,110.07,1210.77,394.37
+2023-12-20,Lampe de Bureau,Mobilier,Sud,Mehdi Jlassi,2.0,52.66,105.32,47.08
+2024-01-16,Chargeur Rapide,Téléphonie,Nord,Omar Mansouri,4.0,33.5,134.0,65.06
+2023-04-25,Souris Sans Fil,Informatique,Sud,Omar Mansouri,2.0,48.01,96.02,34.44
+2023-10-02,Tablette,Téléphonie,Centre,Omar Mansouri,2.0,483.63,967.26,236.73
+2023-05-18,Imprimante Laser,Informatique,Nord,Ahmed Ben Ali,18.0,232.77,4189.86,861.42
+2023-06-18,Écouteurs Bluetooth,Téléphonie,Est,Sonia Trabelsi,5.0,85.63,428.15,177.22
+2024-04-20,Tapis de Sol,Mobilier,Est,Rania Chabbi,4.0,60.32,241.28,103.96
+2024-11-23,Tablette,Téléphonie,Ouest,Sonia Trabelsi,19.0,461.92,8776.48,2460.51
+2024-02-16,Tablette,Téléphonie,Nord,Rania Chabbi,15.0,411.61,6174.15,1457.37
+2023-10-03,Coque Protection,Téléphonie,Nord,Sonia Trabelsi,16.0,15.06,240.96,142.07
+2023-09-12,Chargeur Rapide,Téléphonie,Centre,Omar Mansouri,20.0,33.49,669.8,341.31
+2023-04-22,Écouteurs Bluetooth,Téléphonie,Centre,Sonia Trabelsi,20.0,71.79,1435.8,623.12
+2023-06-18,Imprimante Laser,Informatique,Ouest,Mehdi Jlassi,11.0,265.21,2917.31,635.71
+2023-06-16,Lampe de Bureau,Mobilier,Sud,Rania Chabbi,1.0,51.47,51.47,24.37
+2024-01-14,Imprimante Laser,Informatique,Sud,Rania Chabbi,18.0,,4683.24,1064.83
+2023-01-23,Tablette,Téléphonie,Est,Ahmed Ben Ali,7.0,457.05,3199.35,745.99
+2024-05-12,Écran 24 pouces,Informatique,Sud,Sonia Trabelsi,5.0,292.94,1464.7,452.49
+2024-09-03,Chargeur Rapide,Téléphonie,Nord,Omar Mansouri,19.0,33.19,630.61,253.43
+2024-10-16,Chargeur Rapide,Téléphonie,Centre,Sonia Trabelsi,5.0,34.12,170.6,68.98
+2023-03-05,Chaise de Bureau,Mobilier,Sud,Omar Mansouri,7.0,293.53,2054.71,897.47
+2023-05-17,Bureau Ergonomique,Mobilier,Sud,Ahmed Ben Ali,17.0,384.81,6541.77,2365.4
+2023-06-11,Souris Sans Fil,Informatique,Ouest,Mehdi Jlassi,19.0,43.19,820.61,327.02
+2024-07-17,Chargeur Rapide,Téléphonie,Est,Mehdi Jlassi,6.0,36.48,218.88,111.12
+2024-06-10,Tapis de Sol,Mobilier,Nord,Sonia Trabelsi,14.0,70.44,986.16,430.11
+2024-12-30,Smartphone,Téléphonie,Ouest,Omar Mansouri,17.0,815.13,13857.21,4164.09
+2023-12-06,Coque Protection,Téléphonie,Nord,Omar Mansouri,2.0,14.19,28.38,19.08
+2024-04-22,Souris Sans Fil,Informatique,Est,Rania Chabbi,8.0,41.77,334.16,101.19
+2023-04-22,Lampe de Bureau,Mobilier,Sud,Mehdi Jlassi,6.0,56.62,339.72,123.18
+2024-04-12,Coque Protection,Téléphonie,Nord,Omar Mansouri,15.0,15.52,232.8,131.64
+2024-10-05,Souris Sans Fil,Informatique,Centre,Mehdi Jlassi,5.0,40.9,204.5,72.56
+2024-08-20,Imprimante Laser,Informatique,Nord,Omar Mansouri,16.0,238.28,3812.48,877.9
+2024-10-29,Clavier Mécanique,Informatique,Ouest,Ahmed Ben Ali,5.0,89.04,445.2,137.17
+2023-02-10,Tapis de Sol,Mobilier,Ouest,Mehdi Jlassi,20.0,61.75,1235.0,411.76
+2023-05-28,Tablette,Téléphonie,Sud,Ahmed Ben Ali,16.0,475.34,7605.44,1908.71
+2023-11-04,Tablette,Téléphonie,Sud,Omar Mansouri,16.0,426.69,6827.04,1691.42
+2024-10-04,Écran 24 pouces,Informatique,Nord,Mehdi Jlassi,20.0,339.55,6791.0,2070.46
+2023-09-09,Écouteurs Bluetooth,Téléphonie,Centre,Mehdi Jlassi,9.0,83.16,748.44,298.35
+2024-02-04,Étagère Modulable,Mobilier,Ouest,Omar Mansouri,18.0,127.2,2289.6,845.74
+2023-04-15,Souris Sans Fil,Informatique,Est,Mehdi Jlassi,10.0,41.73,417.3,158.04
+2023-12-05,Clavier Mécanique,Informatique,Ouest,Mehdi Jlassi,-1.0,80.35,482.1,137.56
+2023-04-28,Tablette,Téléphonie,Nord,Mehdi Jlassi,6.0,477.12,2862.72,800.33
+2024-10-15,Coque Protection,Téléphonie,Nord,Omar Mansouri,1.0,16.46,16.46,11.16
+2024-06-19,Tablette,Téléphonie,Ouest,Rania Chabbi,10.0,482.41,4824.1,1493.99
+2023-06-18,Tablette,Téléphonie,Nord,Rania Chabbi,9.0,488.39,4395.51,1288.3
+2023-09-27,Chargeur Rapide,Téléphonie,Sud,Omar Mansouri,4.0,37.59,150.36,63.57
+2024-11-05,Chargeur Rapide,Téléphonie,Est,Rania Chabbi,1.0,31.93,31.93,14.28
+2023-01-01,Imprimante Laser,Informatique,Est,Sonia Trabelsi,14.0,264.29,3700.06,840.06
+2023-07-06,Écouteurs Bluetooth,Téléphonie,Sud,Mehdi Jlassi,9.0,76.48,688.32,306.74
+2024-10-22,Smartphone,Téléphonie,Est,Rania Chabbi,19.0,770.51,14639.69,3935.29
+2024-01-20,Souris Sans Fil,Informatique,Centre,Sonia Trabelsi,12.0,41.57,498.84,200.41
+2023-08-14,Imprimante Laser,Informatique,Nord,Mehdi Jlassi,8.0,251.88,2015.04,399.18
+2024-01-06,Bureau Ergonomique,Mobilier,Ouest,Sonia Trabelsi,14.0,355.39,4975.46,1752.77
