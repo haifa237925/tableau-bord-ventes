@@ -76,7 +76,20 @@ elif page == "Nettoyage":
 
 elif page == "Analyse & KPI":
     st.header("📈 Analyse & KPI")
-    st.info("Cette section sera développée au Sprint 2.")
+
+    if "df_propre" not in st.session_state:
+        st.warning("⚠️ Veuillez d'abord importer et nettoyer vos données.")
+    else:
+        from kpi import calculer_kpi, calculer_croissance
+        from pages.analyse import afficher_kpi, afficher_graphiques
+
+        df = st.session_state["df_propre"]
+        kpi = calculer_kpi(df)
+        croissance = calculer_croissance(df)
+
+        afficher_kpi(kpi, croissance)
+        st.divider()
+        afficher_graphiques(df)
 
 elif page == "Prévision":
     st.header("🔮 Prévision des ventes")
