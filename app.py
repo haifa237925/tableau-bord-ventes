@@ -47,54 +47,143 @@ if page == "Importation des données":
                     st.error(f"❌ Erreur SQLite : {erreur}")
 
 elif page == "Nettoyage":
-    st.header("🧹 Nettoyage des données")
+    st.header("Nettoyage des donnees")
 
     if "df" not in st.session_state:
-        st.warning("⚠️ Veuillez d'abord importer un fichier CSV dans la section 'Importation des données'.")
+        st.warning("Veuillez d'abord importer un fichier CSV.")
     else:
-        from nettoyage import detecter_anomalies, nettoyer_donnees, sauvegarder_donnees_propres, afficher_rapport
-
         df = st.session_state["df"]
 
-        rapport = detecter_anomalies(df)
+        from nettoyage import (analyser_anomalies, nettoyer_donnees,
+                               sauvegarder_donnees_propres, afficher_rapport)
 
-        st.subheader("🔍 Anomalies détectées")
-        st.write(f"- Valeurs manquantes : **{rapport['total_manquantes']}**")
-        st.write(f"- Doublons : **{rapport['total_doublons']}**")
-        st.write(f"- Quantités négatives : **{rapport['quantites_negatives']}**")
+        st.subheader("Choisissez une strategie de nettoyage")
+        strategie = st.selectbox(
+            "Comment remplir les valeurs manquantes numeriques ?",
+            ["median", "moyenne", "zero"],
+            help="Median = valeur du milieu, Moyenne = valeur moyenne, Zero = remplacer par 0"
+        )
 
-        if st.button("🧹 Lancer le nettoyage"):
-            df_propre = nettoyer_donnees(df)
-            succes, erreur = sauvegarder_donnees_propres(df_propre)
+        col1, col2 = st.columns(2)
+        with col1:
+            if st.button("Analyser les anomalies"):
+                anomalies = analyser_anomalies(df)
+                st.session_state["anomalies"] = anomalies
+                st.success("Analyse terminee !")
 
-            if succes:
+        with col2:
+            if st.button("Nettoyer les donnees"):
+                anomalies = analyser_anomalies(df)
+                df_propre, nb_doublons = nettoyer_donnees(df, strategie)
                 st.session_state["df_propre"] = df_propre
-                st.success("✅ Données nettoyées et sauvegardées dans SQLite !")
-                afficher_rapport(df, df_propre, rapport)
-            else:
-                st.error(f"Erreur SQLite : {erreur}")
+                st.session_state["anomalies"] = anomalies
+                st.session_state["nb_doublons"] = nb_doublons
+                succes, erreur = sauvegarder_donnees_propres(df_propre)
+                if succes:
+                    st.success("Donnees nettoyees et sauvegardees !")
+                else:
+                    st.error(f"Erreur : {erreur}")
+
+        if "df_propre" in st.session_state:
+            afficher_rapport(
+                df,
+                st.session_state["df_propre"],
+                st.session_state["anomalies"],
+                st.session_state.get("nb_doublons", 0)
+            )
+
 
 elif page == "Analyse & KPI":
-    st.header("📈 Analyse & KPI")
+    st.header("Analyse Descriptive et KPI")
 
-    if "df_propre" not in st.session_state:
-        st.warning("⚠️ Veuillez d'abord importer et nettoyer vos données.")
+    df_source = None
+    if "df_propre" in st.session_state:
+        df_source = st.session_state["df_propre"]
+        st.success("Utilisation des donnees nettoyees.")
+    elif "df" in st.session_state:
+        df_source = st.session_state["df"]
+        st.warning("Donnees brutes utilisees. Effectuez le nettoyage d'abord.")
     else:
-        from kpi import calculer_kpi, calculer_croissance
+        df_temp, erreur = __import__("kpi").charger_donnees_propres()
+        if df_temp is not None:
+            df_source = df_temp
+            st.info("Donnees chargees depuis la base SQLite.")
+
+    if df_source is None:
+        st.warning("Veuillez importer un fichier CSV d'abord.")
+    else:
+        from kpi import calculer_kpi
         from pages.analyse import afficher_kpi, afficher_graphiques
 
-        df = st.session_state["df_propre"]
-        kpi = calculer_kpi(df)
-        croissance = calculer_croissance(df)
+        kpi = calculer_kpi(df_source)
+        afficher_kpi(kpi)
+        afficher_graphiques(df_source, kpi)
 
-        afficher_kpi(kpi, croissance)
-        st.divider()
-        afficher_graphiques(df)
 
 elif page == "Prévision":
-    st.header("🔮 Prévision des ventes")
-    st.info("Cette section sera développée au Sprint 3.")
+    st.header("Prevision et Dashboard Interactif")
+
+    df_source = None
+    if "df_propre" in st.session_state:
+        df_source = st.session_state["df_propre"]
+    elif "df" in st.session_state:
+        df_source = st.session_state["df"]
+
+    from pages.dashboard import afficher_dashboard, afficher_previsions
+
+    onglet1, onglet2 = st.tabs(["Dashboard Interactif", "Prevision des Ventes"])
+
+    with onglet1:
+        if df_source is None:
+            st.warning("Veuillez importer un fichier CSV d'abord.")
+        else:
+            afficher_dashboard(df_source)
+
+    with onglet2:
+        afficher_previsions()
 
 elif page == "Export":
-    st.header("📤 Export des résultats")
-    st.info("Cette section sera développée au Sprint 4.")
+    st.header("Export des Resultats")
+
+    df_source = None
+    if "df_propre" in st.session_state:
+        df_source = st.session_state["df_propre"]
+    elif "df" in st.session_state:
+        df_source = st.session_state["df"]
+
+    if df_source is None:
+        st.warning("Veuillez importer un fichier CSV d'abord.")
+    else:
+        from kpi import calculer_kpi
+        from pages.export import charger_donnees_export, generer_pdf, generer_excel
+
+        kpi = calculer_kpi(df_source)
+
+        st.subheader("Choisissez le format d'export")
+        col1, col2 = st.columns(2)
+
+        with col1:
+            st.markdown("### Export PDF")
+            st.write("Rapport complet avec KPI, top produits, regions et evolution mensuelle.")
+            if st.button("Generer le rapport PDF"):
+                with st.spinner("Generation du PDF en cours..."):
+                    pdf_bytes = generer_pdf(df_source, kpi)
+                st.download_button(
+                    label="Telecharger le PDF",
+                    data=pdf_bytes,
+                    file_name="rapport_ventes.pdf",
+                    mime="application/pdf"
+                )
+
+        with col2:
+            st.markdown("### Export Excel")
+            st.write("Fichier Excel avec 4 feuilles : Donnees, KPI, Top Produits, Evolution.")
+            if st.button("Generer le fichier Excel"):
+                with st.spinner("Generation Excel en cours..."):
+                    excel_bytes = generer_excel(df_source, kpi)
+                st.download_button(
+                    label="Telecharger Excel",
+                    data=excel_bytes,
+                    file_name="rapport_ventes.xlsx",
+                    mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+                )
